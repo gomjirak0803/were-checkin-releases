@@ -1,6 +1,6 @@
 # 위아째낑-We're Checkin' 사용 가이드
 
-**Windows 1.0.0 · Mac 테스트판 1.0.0-mac.1**　|　2026.12.13
+**Windows 1.0.0 · Mac 테스트판 1.0.0-mac.3**　|　2026.12.14
 
 [설치 안내](https://github.com/gomjirak0803/were-checkin-releases#readme) · [PDF 보기](Were-Checkin-Guide.pdf) · [검색용 HTML 받기 · ZIP](https://github.com/gomjirak0803/were-checkin-releases/raw/refs/heads/main/guide/Were-Checkin-Guide-HTML.zip)
 
@@ -363,7 +363,7 @@ ZIP의 압축을 풀고 안에 있는 HTML 파일을 브라우저에서 열어 �
 
 ### 설치 파일과 업데이트
 
-**Windows x64**는 [최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)의 Setup 실행 파일을 사용합니다. 앱 이름 아래 버전을 눌러 **업데이트 확인**을 선택하세요. **Mac 테스트판**은 자동 업데이트가 없어 [릴리스 목록](https://github.com/gomjirak0803/were-checkin-releases/releases)에서 M 시리즈는 arm64, Intel은 x64 DMG를 직접 받습니다.
+앱 이름 아래 버전 → **업데이트 확인**을 누르세요. **Windows**는 [정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest) Setup을 사용합니다. **Mac**은 mac.3부터 **DMG 받기 → Finder에서 보기**로 맞는 파일을 받습니다. ⌘Q로 종료한 뒤 응용 프로그램의 앱을 대치하세요. mac.1·2는 [mac.3](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.3)을 직접 설치하세요. M 시리즈는 arm64, Intel은 x64입니다.
 
 [설치 안내](https://github.com/gomjirak0803/were-checkin-releases#readme)에서 서명과 지원 범위를 확인하고 릴리스의 SHA-256과 파일을 대조하세요. Mac에서 실행이 차단되면 보안 설정을 유지한 채 표시된 문구를 알려 주세요.
 

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0-mac.3",
+  "releaseNotes": "앱 이름 아래에서 새 버전을 확인할 수 있어요. DMG 받기를 누르면 이 Mac에 맞는 파일을 저장하고 검증해요. 시청을 마친 뒤 Finder에서 직접 설치하세요.",
+  "files": [
+    {
+      "url": "Were-Checkin-1.0.0-mac.3-arm64.dmg",
+      "size": 118301360,
+      "sha512": "gV4FQJRcuEkH8399WGx7q6omiFDNHFLyYz51JHQUW4kIvwuWQvpB5AJ9Rih+QJIdVjYNMcE1RwFgYbt6ToEi1A=="
+    },
+    {
+      "url": "Were-Checkin-1.0.0-mac.3-x64.dmg",
+      "size": 125425735,
+      "sha512": "TCR1OBHlsWQrstzRnhq+1+3UaGo2vlcuvNS2EceJBi+gYNbTmlYJpgl7xCshk1C8/kga5Szb2qRgDFJp1AOi5A=="
+    }
+  ]
+}
