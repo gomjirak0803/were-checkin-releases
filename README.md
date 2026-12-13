@@ -5,7 +5,8 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 | 운영체제 | 다운로드 | 설치 파일 |
 | --- | --- | --- |
 | Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
-| macOS · Apple Silicon(M 시리즈) | **[Mac 테스트판 1.0.0-mac.1](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `.dmg` |
+| macOS · Apple Silicon(M 시리즈) | **[Mac 테스트판 · Apple Silicon](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `arm64.dmg` |
+| macOS · Intel | **[Mac 테스트판 · Intel](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `x64.dmg` |
 
 ## Windows 설치
 
@@ -21,7 +22,9 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 
 ## Mac 테스트판 설치
 
-Intel Mac은 지원하지 않습니다. 이 빌드는 임시 서명만 적용했으며 Apple Developer ID 서명과 공증을 받지 않았습니다. macOS에서 실행을 차단하면 보안 설정을 그대로 유지하고 차단 문구를 알려 주세요.
+ → **이 Mac에 관하여**에서 칩이나 프로세서를 확인하세요. **Apple M 시리즈**는 `arm64.dmg`, **Intel**은 `x64.dmg`로 끝나는 파일을 선택하세요.
+
+두 빌드 모두 임시 서명만 적용했으며 Apple Developer ID 서명과 공증을 받지 않았습니다. macOS에서 실행을 차단하면 보안 설정을 그대로 유지하고 차단 문구를 알려 주세요.
 
 1. [Mac 테스트판 안내](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)에서 DMG를 내려받고 SHA-256을 확인하세요.
 2. DMG를 열어 앱을 **응용 프로그램** 폴더에 복사하고 디스크 이미지를 추출한 뒤 앱을 실행하세요.
