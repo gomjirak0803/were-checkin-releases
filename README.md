@@ -11,8 +11,8 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 | 운영체제 | 다운로드 | 설치 파일 |
 | --- | --- | --- |
 | Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
-| macOS · Apple Silicon(M 시리즈) | **[Mac 테스트판 · Apple Silicon](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `arm64.dmg` |
-| macOS · Intel | **[Mac 테스트판 · Intel](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `x64.dmg` |
+| macOS · Apple Silicon(M 시리즈) | **[Mac 테스트판 · Apple Silicon](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.2)** | `arm64.dmg` |
+| macOS · Intel | **[Mac 테스트판 · Intel](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.2)** | `x64.dmg` |
 
 ## Windows 설치
 
@@ -30,11 +30,11 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 
  → **이 Mac에 관하여**에서 칩이나 프로세서를 확인하세요. **Apple M 시리즈**는 `arm64.dmg`, **Intel**은 `x64.dmg`로 끝나는 파일을 선택하세요.
 
-두 빌드 모두 임시 서명만 적용했으며 Apple Developer ID 서명과 공증을 받지 않았습니다. macOS에서 실행을 차단하면 보안 설정을 그대로 유지하고 차단 문구를 알려 주세요.
+두 빌드 모두 macOS 앱에 임시 서명을 적용했으며 Apple Developer ID 서명과 공증을 받지 않았습니다. macOS에서 실행을 차단하면 보안 설정을 그대로 유지하고 차단 문구를 알려 주세요.
 
-1. [Mac 테스트판 안내](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)에서 DMG를 내려받고 SHA-256을 확인하세요.
-2. DMG를 열어 앱을 **응용 프로그램** 폴더에 복사하고 디스크 이미지를 추출한 뒤 앱을 실행하세요.
-3. **Live Timing**으로 먼저 접속해 보세요. Mac에서는 새 프로필로 시작하며 로컬 Whisper와 자동 업데이트는 지원하지 않습니다.
+1. [Mac 테스트판 안내](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.2)에서 DMG를 내려받고 SHA-256을 확인하세요.
+2. 기존 앱은 **⌘Q**로 종료하세요. DMG를 열어 앱을 **응용 프로그램** 폴더에 복사하고 기존 앱이 있으면 **대치**를 선택하세요. 디스크 이미지를 추출한 뒤 앱을 실행하세요.
+3. **Live Timing**으로 먼저 접속해 보세요. mac.1에서 업데이트하면 같은 설정 프로필을 사용합니다. Mac 테스트판은 로컬 Whisper와 자동 업데이트는 지원하지 않습니다.
 
 ## 처음 시청하기
 
