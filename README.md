@@ -1,10 +1,13 @@
 # 위아째낑-We're Checkin'
 
-F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치하고 같은 장면에 맞춰 볼 수 있는 Windows 데스크톱 앱입니다.
+F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치하고 같은 장면에 맞춰 볼 수 있는 데스크톱 앱입니다.
 
-**[Windows x64 최신 버전 다운로드](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** · [문제 제보](https://github.com/gomjirak0803/were-checkin-releases/issues/new)
+| 운영체제 | 다운로드 | 설치 파일 |
+| --- | --- | --- |
+| Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
+| macOS · Apple Silicon(M 시리즈) | **[Mac 테스트판 1.0.0-mac.1](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)** | `.dmg` |
 
-## 설치
+## Windows 설치
 
 1. 위 링크에서 파일 이름이 `Were-Checkin-Setup-`으로 시작하는 **`.exe` 파일 하나**를 받으세요.
 2. 데모나 기존 앱을 완전히 종료하고 설치 파일을 실행하세요. 데모를 사용했다면 첫 실행 시 같은 PC의 보드와 로그인 설정을 가져옵니다. 데모 원본은 유지됩니다.
@@ -16,6 +19,14 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 >
 > 이 버전은 지원이 종료된 Electron 35를 사용합니다. 앱을 제거한 뒤에도 사용자 설정과 로그인 정보가 PC에 남을 수 있습니다. 공용 PC에서는 사용을 피하세요.
 
+## Mac 테스트판 설치
+
+Intel Mac은 지원하지 않습니다. 이 빌드는 임시 서명만 적용했으며 Apple Developer ID 서명과 공증을 받지 않았습니다. macOS에서 실행을 차단하면 보안 설정을 그대로 유지하고 차단 문구를 알려 주세요.
+
+1. [Mac 테스트판 안내](https://github.com/gomjirak0803/were-checkin-releases/releases/tag/v1.0.0-mac.1)에서 DMG를 내려받고 SHA-256을 확인하세요.
+2. DMG를 열어 앱을 **응용 프로그램** 폴더에 복사하고 디스크 이미지를 추출한 뒤 앱을 실행하세요.
+3. **Live Timing**으로 먼저 접속해 보세요. Mac에서는 새 프로필로 시작하며 로컬 Whisper와 자동 업데이트는 지원하지 않습니다.
+
 ## 처음 시청하기
 
 | 하고 싶은 일 | 방법 |
@@ -23,12 +34,12 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 | 타이밍만 바로 보기 | 첫 화면에서 **Live Timing**을 선택하고 **Open Live Timing**을 누르세요. 로그인 없이 시작할 수 있습니다. |
 | 보드에 화면 배치하기 | **Open Board**로 보드를 열고 원하는 소스를 끌어 놓으세요. 네 모서리에 하나씩 놓으면 최대 4개 화면을 볼 수 있습니다. |
 | 중계와 데이터 맞추기 | **싱크 센터**에서 레이스는 **공식 이벤트**, 연습 주행과 퀄리파잉은 **남은 시간**을 선택하세요. 쿠팡플레이가 보드에 있으면 해당 영상이 기준으로 고정됩니다. |
-| 새 버전 확인하기 | 앱 이름 아래의 버전을 누르면 변경 사항과 **업데이트 확인** 버튼이 보입니다. 새 버전이 있으면 **설치 파일 받기**를 눌러 직접 설치할 수 있습니다. |
+| 새 버전 확인하기 | Windows는 앱 이름 아래의 버전에서 **업데이트 확인**을 누르세요. Mac 테스트판은 [릴리스 목록](https://github.com/gomjirak0803/were-checkin-releases/releases)에서 새 DMG를 직접 받으세요. |
 
 이 앱은 비공식 팬 프로젝트입니다. 영상 이용에는 해당 서비스의 계정과 시청 권한이 필요합니다. 구독 등급과 세션에 따라 제공되는 영상과 데이터가 다를 수 있습니다.
 
 ## 문제가 생겼다면
 
-[GitHub Issues](https://github.com/gomjirak0803/were-checkin-releases/issues/new)에 앱 버전, Windows 버전, 발생 순서, 예상한 동작과 실제 결과를 적어 주세요. 화면 배치 문제라면 해상도와 배율도 알려 주세요.
+[GitHub Issues](https://github.com/gomjirak0803/were-checkin-releases/issues/new)에 앱 버전, 운영체제 버전, 발생 순서, 예상한 동작과 실제 결과를 적어 주세요. Mac에서는 칩 종류를, 화면 배치 문제라면 해상도와 배율도 알려 주세요.
 
 **제보 내용은 공개됩니다.** 이메일, 계정 정보, API 키, 쿠키, 인증 토큰과 원본 로그는 올리지 마세요. 스크린샷에서도 개인정보를 가려 주세요.
