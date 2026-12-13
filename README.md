@@ -6,6 +6,8 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 
 처음에는 01~04에서 보드를 열고 서로 연결하는 방법을 익혀 보세요. 쿠팡플레이와 F1TV를 맞출 때는 [레이스·스프린트](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-09) 또는 [연습 주행·퀄리파잉](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-10)으로 바로 이동하세요.
 
+**[세션별 화면 구성과 보드 연동표](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-30)** · [드라이버 트래커](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-15) · [피트 복귀 예측](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-16) · [OT 배지](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-17) · [황색기와 관련 차량](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-18)
+
 | 운영체제 | 다운로드 | 설치 파일 |
 | --- | --- | --- |
 | Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
