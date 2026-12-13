@@ -2,9 +2,9 @@
 
 **Windows 1.0.0 · Mac 테스트판 1.0.0-mac.1**　|　2026.12.13
 
-[설치 안내](https://github.com/gomjirak0803/were-checkin-releases#readme) · [PDF 보기](Were-Checkin-Guide.pdf) · [검색용 HTML 받기](https://github.com/gomjirak0803/were-checkin-releases/raw/refs/heads/main/guide/Were-Checkin-Guide.html)
+[설치 안내](https://github.com/gomjirak0803/were-checkin-releases#readme) · [PDF 보기](Were-Checkin-Guide.pdf) · [검색용 HTML 받기 · ZIP](https://github.com/gomjirak0803/were-checkin-releases/raw/refs/heads/main/guide/Were-Checkin-Guide-HTML.zip)
 
-HTML은 파일로 저장한 뒤 브라우저에서 열어 주세요. 인터넷 없이도 검색하고 그림을 확대할 수 있습니다. 그림은 Windows 배포판에 예시 데이터를 넣어 캡처한 화면입니다. 실제 경기 기록이나 중계 영상은 포함하지 않았습니다.
+ZIP의 압축을 풀고 안에 있는 HTML 파일을 브라우저에서 열어 주세요. 인터넷 없이도 검색하고 그림을 확대할 수 있습니다. 그림은 Windows 배포판에 예시 데이터를 넣어 캡처한 화면입니다. 실제 경기 기록이나 중계 영상은 포함하지 않았습니다.
 
 **빠른 시작은 01~04**, 기능별 자세한 설명은 05~14입니다. 쿠팡플레이와 F1TV를 함께 쓰면 04를 읽고 레이스는 09, 연습 주행과 퀄리파잉은 10으로 가세요.
 
