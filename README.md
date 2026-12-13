@@ -2,6 +2,10 @@
 
 F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치하고 같은 장면에 맞춰 볼 수 있는 데스크톱 앱입니다.
 
+**[화면으로 보는 사용 가이드](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#readme)** · [PDF 받기](https://github.com/gomjirak0803/were-checkin-releases/raw/refs/heads/main/guide/Were-Checkin-Guide.pdf) · [검색용 HTML 받기](https://github.com/gomjirak0803/were-checkin-releases/raw/refs/heads/main/guide/Were-Checkin-Guide.html)
+
+처음에는 01~04에서 보드를 열고 서로 연결하는 방법을 익혀 보세요. 쿠팡플레이와 F1TV를 맞출 때는 [레이스·스프린트](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-09) 또는 [연습 주행·퀄리파잉](https://github.com/gomjirak0803/were-checkin-releases/tree/main/guide#part-10)으로 바로 이동하세요.
+
 | 운영체제 | 다운로드 | 설치 파일 |
 | --- | --- | --- |
 | Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
