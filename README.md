@@ -11,8 +11,8 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 | 운영체제 | 다운로드 | 설치 파일 |
 | --- | --- | --- |
 | Windows x64 | **[최신 정식판](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)** | `.exe` |
-| macOS · Apple Silicon(M 시리즈) | **[Mac 정식판 · Apple Silicon](https://github.com/gomjirak0803/were-checkin-releases/releases/download/v1.0.1/Were-Checkin-1.0.1-arm64.dmg)** | `arm64.dmg` |
-| macOS · Intel | **[Mac 정식판 · Intel](https://github.com/gomjirak0803/were-checkin-releases/releases/download/v1.0.1/Were-Checkin-1.0.1-x64.dmg)** | `x64.dmg` |
+| macOS · Apple Silicon(M 시리즈) | **[Mac 정식판 · Apple Silicon](https://github.com/gomjirak0803/were-checkin-releases/releases/download/v1.0.2/Were-Checkin-1.0.2-arm64.dmg)** | `arm64.dmg` |
+| macOS · Intel | **[Mac 정식판 · Intel](https://github.com/gomjirak0803/were-checkin-releases/releases/download/v1.0.2/Were-Checkin-1.0.2-x64.dmg)** | `x64.dmg` |
 
 ## Windows 설치
 
@@ -22,7 +22,7 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 
 > **설치 전 확인**
 >
-> 1.0.1은 Windows 게시자 서명이 없어 알 수 없는 게시자 경고가 표시될 수 있습니다. 다운로드한 파일의 SHA-256을 릴리스에 적힌 값과 비교하세요. 값이 다르거나 출처가 불분명하면 실행하지 마세요.
+> 1.0.2는 Windows 게시자 서명이 없어 알 수 없는 게시자 경고가 표시될 수 있습니다. 다운로드한 파일의 SHA-256을 릴리스에 적힌 값과 비교하세요. 값이 다르거나 출처가 불분명하면 실행하지 마세요.
 >
 > 이 버전은 지원이 종료된 Electron 35를 사용합니다. 앱을 제거한 뒤에도 사용자 설정과 로그인 정보가 PC에 남을 수 있습니다. 공용 PC에서는 사용을 피하세요.
 
@@ -34,7 +34,7 @@ F1 중계, 온보드 영상, 라이브 타이밍을 여러 모니터에 배치�
 
 1. [정식판 안내](https://github.com/gomjirak0803/were-checkin-releases/releases/latest)에서 DMG를 내려받고 SHA-256을 확인하세요.
 2. 기존 앱은 **⌘Q**로 종료하세요. DMG를 열어 앱을 **응용 프로그램** 폴더에 복사하고 기존 앱이 있으면 **대치**를 선택하세요. 디스크 이미지를 추출한 뒤 앱을 실행하세요.
-3. mac.1–mac.3 사용자는 `v1.0.1` 정식판을 한 번 직접 설치하세요. 기존 Preview 프로필(`Were Checkin Preview`)만 있는 경우 해당 설정이 이어지며, 정식 프로필(`Were Checkin`)이 이미 있으면 별도 병합 없이 정식 프로필을 사용합니다(수동으로 폴더를 합치지 마세요). 인증이나 API 키가 복원되지 않으면 다시 로그인하거나 키를 입력해 주세요. 이후에는 앱에서 새 버전을 확인하고 이 Mac에 맞는 DMG를 받을 수 있습니다.
+3. mac.1–mac.3 사용자는 `v1.0.2` 정식판을 한 번 직접 설치하세요. 기존 Preview 프로필(`Were Checkin Preview`)만 있는 경우 해당 설정이 이어지며, 정식 프로필(`Were Checkin`)이 이미 있으면 별도 병합 없이 정식 프로필을 사용합니다(수동으로 폴더를 합치지 마세요). 인증이나 API 키가 복원되지 않으면 다시 로그인하거나 키를 입력해 주세요. 이후에는 앱에서 새 버전을 확인하고 이 Mac에 맞는 DMG를 받을 수 있습니다.
 4. **AI 자막 → 로컬 Whisper 관리 → 모델 다운로드**를 누르면 로컬 Whisper가 영어 자막을 만듭니다. M 시리즈는 Metal이 기본이며 CPU로 바꿀 수 있습니다. Intel은 CPU를 사용합니다. 외부 번역 API는 별도 키가 필요하며 요금이 발생할 수 있습니다.
 
 Windows에서 보드를 옮기려면 앱을 종료한 뒤 데모의 `%APPDATA%\F1 Live Timing Demo Release\workspace-settings.json` 또는 정식판의 `%APPDATA%\Were Checkin\workspace-settings.json`만 본인 Mac에 복사하세요. F1TV 구독 계정으로 로그인하고 앱 버전 → **Windows 보드 배치 가져오기**에서 파일을 선택하세요. 기존 보드에 새 창이 추가됩니다. 로그인 정보와 API 키는 옮기지 않습니다.
